@@ -8,7 +8,13 @@ I've spent 15 years in IT keeping companies running: identity, security, devices
 
 ## 🤖 How I Build with AI
 
-On top of my IT background, I stay current with the newest AI models and the tools built around them, and I'm currently moving my workflow to T3 Code. I treat the models like a team, each with its own role. Claude Opus writes most of my code. ChatGPT and Gemini review it and generate images. DeepSeek V4.1 Flash gives the UI a hard second look. I keep testing new models and harnesses, including open-weight ones from DeepSeek, Kimi, Qwen and Z.ai, to learn their strengths and when each one earns a spot.
+On top of my IT background, I stay current with the newest AI models and the tools built around them, and I'm currently moving my workflow to T3 Code. I treat the models like a team, each with its own role. My Orange Pi server running Debian Linux is always on, so my agents keep working even when my laptop is shut down.
+
+- Claude Opus writes most of my code.
+- ChatGPT and Gemini review it and generate images.
+- DeepSeek V4.1 Flash gives the UI a hard second look.
+
+I keep testing new models and harnesses, including open-weight ones from DeepSeek, Kimi, Qwen and Z.ai, to learn their strengths and when each one earns a spot.
 
 I don't just chat with AI. I conduct research, create architecture & design docs, plan out the development roadmap, build, and test.
 
