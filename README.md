@@ -1,8 +1,8 @@
 # Hi, I'm Sev 👋
 
-**Systems Engineer · IAM & Security · AI-assisted builder**
+**Systems Engineer · IAM, MDM, Networking, Virtualization, Security & now: AI-assisted builder**
 
-I've spent 15 years in IT keeping companies running: identity, security, devices, and the dozens of SaaS platforms a business depends on. These days I also build software, and I build it with AI as a core part of the workflow. This profile is where I put that work in public. I'm also a home lab tinkerer: I use an **Orange Pi 4 Pro** as a server running Debian Trixie with multiple Docker containers. It also handles a full XFCE desktop with the Claude Desktop app :D My favorite service though has to be [Pi-hole](https://github.com/pi-hole/pi-hole), which I like enough to [build mods for.](https://github.com/SudoSev/pihole-sidebar-mods)
+I've spent 15 years in IT keeping companies running: identity, servers, networking, devices, security and the dozens of SaaS platforms a business depends on. These days I also build software, and I build it with AI as a core part of the workflow. This profile is where I put that work in public. I'm also a home lab tinkerer: I use an **Orange Pi 4 Pro** as a server running Debian Trixie with multiple Docker containers. It also handles a full XFCE desktop with the Claude Desktop app :D My favorite service though has to be [Pi-hole](https://github.com/pi-hole/pi-hole), which I like enough to [build mods for.](https://github.com/SudoSev/pihole-sidebar-mods)
 
 ---
 
