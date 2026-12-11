@@ -13,6 +13,18 @@ Besides my core IT skills, I'm well versed in the latest AI models and the tooli
 I don't just chat with AI. I conduct research, create architecture & design docs, plan out the development roadmap, build, and test.
 
 
+### 🚀 Featured Projects
+
+| Project | What It Is | Built With | Links |
+|---|---|---|---|
+| 📶 **Airwaves** | A free Mac app that shows every Wi-Fi network around you and explains in plain English what's slowing yours down, plus a LAN scan, internet check and speed test | Swift, SwiftUI, CoreWLAN | [Website](https://sudosev.github.io/Airwaves/) - [Code](https://github.com/SudoSev/Airwaves) |
+| 🍕 **Papi's Pizza** | A playful, animated one-page site for a fictional pizzeria run by a retired plumber, complete with an exploding hero pizza and interactive scroll animations | HTML, CSS, vanilla JavaScript, Web Animations API | [Live Demo](https://papis-pizza-six.vercel.app) |
+| 🐦 **Pelican Beach Day** | An interactive 3D beach scene where a cartoon pelican bikes the boardwalk. Everything is made in code, with no downloaded models. | three.js, Vite, Vitest | [Live Demo](https://pelican-beach-day.vercel.app) - [Code](https://github.com/SudoSev/pelican-beach-day) |
+| 🧾 **EvenLedger** | Splits a restaurant bill and tip to the exact cent, with no silent rounding | HTML, CSS, JavaScript, unit tests | [Live Demo](https://sudosev.github.io/EvenLedger/) - [Code](https://github.com/SudoSev/EvenLedger) |
+| 🎨 **Moodboard Lab** | Pick a mood, get a palette: generates color palettes for 16 moods, previews them on real layouts, checks WCAG contrast, and exports to CSS, Tailwind, or JSON | React, TypeScript, Vite, Vitest, Playwright | [Live Demo](https://moodboard-lab.vercel.app) - [Code](https://github.com/SudoSev/moodboard-lab) |
+| 🌡️ **Pi-hole Sidebar Mods** | Brings CPU temperature back to the Pi-hole v6 sidebar, shows memory in GB, and survives updates | Bash, CSS, cron | [Code](https://github.com/SudoSev/pihole-sidebar-mods) |
+| 🍎 **JAMF & Mac Administration** | Scripts and extension attributes for managing a fleet of macOS devices | Bash, Jamf Pro | [Code](https://github.com/SudoSev/jamf-mac-administration) |
+
 ### Skills in My Toolkit
 
 These are some of the ones I rely on:
@@ -32,21 +44,7 @@ These are some of the ones I rely on:
 3. **Break it into phases.** Each phase gets its own document with a clear scope and tests.
 4. **Delegate and build.** I run each phase in its own thread, where Opus orchestrates smaller Sonnet or Haiku agents to do the work.
 
-Planning up front keeps the AI aligned with what I actually want, and splitting the work keeps each agent fast, focused, and cheap to run. Papi's Pizza, below, was built exactly this way, from architecture doc to phased delivery.
-
----
-
-## 🚀 Featured Projects
-
-| Project | What It Is | Built With | Links |
-|---|---|---|---|
-| 📶 **Airwaves** | A free Mac app that shows every Wi-Fi network around you and explains in plain English what's slowing yours down, plus a LAN scan, internet check and speed test | Swift, SwiftUI, CoreWLAN | [Website](https://sudosev.github.io/Airwaves/) - [Code](https://github.com/SudoSev/Airwaves) |
-| 🍕 **Papi's Pizza** | A playful, animated one-page site for a fictional pizzeria run by a retired plumber, complete with an exploding hero pizza and interactive scroll animations | HTML, CSS, vanilla JavaScript, Web Animations API | [Live Demo](https://papis-pizza-six.vercel.app) |
-| 🐦 **Pelican Beach Day** | An interactive 3D beach scene where a cartoon pelican bikes the boardwalk. Everything is made in code, with no downloaded models. | three.js, Vite, Vitest | [Live Demo](https://pelican-beach-day.vercel.app) - [Code](https://github.com/SudoSev/pelican-beach-day) |
-| 🧾 **EvenLedger** | Splits a restaurant bill and tip to the exact cent, with no silent rounding | HTML, CSS, JavaScript, unit tests | [Live Demo](https://sudosev.github.io/EvenLedger/) - [Code](https://github.com/SudoSev/EvenLedger) |
-| 🎨 **Moodboard Lab** | Pick a mood, get a palette: generates color palettes for 16 moods, previews them on real layouts, checks WCAG contrast, and exports to CSS, Tailwind, or JSON | React, TypeScript, Vite, Vitest, Playwright | [Live Demo](https://moodboard-lab.vercel.app) - [Code](https://github.com/SudoSev/moodboard-lab) |
-| 🌡️ **Pi-hole Sidebar Mods** | Brings CPU temperature back to the Pi-hole v6 sidebar, shows memory in GB, and survives updates | Bash, CSS, cron | [Code](https://github.com/SudoSev/pihole-sidebar-mods) |
-| 🍎 **JAMF & Mac Administration** | Scripts and extension attributes for managing a fleet of macOS devices | Bash, Jamf Pro | [Code](https://github.com/SudoSev/jamf-mac-administration) |
+Planning up front keeps the AI aligned with what I actually want, and splitting the work keeps each agent fast, focused, and cheap to run. Papi's Pizza, above, was built exactly this way, from architecture doc to phased delivery.
 
 ---
 
