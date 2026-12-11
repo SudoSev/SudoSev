@@ -40,6 +40,7 @@ Planning up front keeps the AI aligned with what I actually want, and splitting 
 
 | Project | What It Is | Built With | Links |
 |---|---|---|---|
+| 📶 **Airwaves** | A free Mac app that shows every Wi-Fi network around you and explains in plain English what's slowing yours down, plus a LAN scan, internet check and speed test | Swift, SwiftUI, CoreWLAN | [Website](https://sudosev.github.io/Airwaves/) - [Code](https://github.com/SudoSev/Airwaves) |
 | 🍕 **Papi's Pizza** | A playful, animated one-page site for a fictional pizzeria run by a retired plumber, complete with an exploding hero pizza and interactive scroll animations | HTML, CSS, vanilla JavaScript, Web Animations API | [Live Demo](https://papis-pizza-six.vercel.app) |
 | 🐦 **Pelican Beach Day** | An interactive 3D beach scene where a cartoon pelican bikes the boardwalk. Everything is made in code, with no downloaded models. | three.js, Vite, Vitest | [Live Demo](https://pelican-beach-day.vercel.app) - [Code](https://github.com/SudoSev/pelican-beach-day) |
 | 🧾 **EvenLedger** | Splits a restaurant bill and tip to the exact cent, with no silent rounding | HTML, CSS, JavaScript, unit tests | [Live Demo](https://sudosev.github.io/EvenLedger/) - [Code](https://github.com/SudoSev/EvenLedger) |
@@ -51,8 +52,8 @@ Planning up front keeps the AI aligned with what I actually want, and splitting 
 
 ## 🛠️ Tech I Work With
 
-- **Languages:** JavaScript · TypeScript · HTML/CSS · Bash
-- **Frameworks & Tools:** React · three.js · Vite · Vitest · Playwright · Git · GitHub Actions
+- **Languages:** Swift · JavaScript · TypeScript · HTML/CSS · Bash
+- **Frameworks & Tools:** SwiftUI · macOS apps · React · three.js · Vite · Vitest · Playwright · Git · GitHub Actions
 - **Hosting:** Vercel · GitHub Pages · Docker
 - **AI:** Claude Code · agent skills · MCP · prompt engineering
 - **IT & Security:** Okta · IAM · Jamf Pro · SaaS administration · network and device security
